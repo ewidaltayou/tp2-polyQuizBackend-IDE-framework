@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 import dotenv from "dotenv";
-import Question from "./src/models/Question.js";
+import Question from "./models/Question.js";
 
 dotenv.config();
 
